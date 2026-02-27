@@ -25,7 +25,7 @@
              </div>
              
              <div class="d-grid">
-                 <button class="btn btn-warning mb-2" @click="openModal(debt)">Ver más / Editar</button>
+                 <button class="btn btn-warning mb-2" @click="openModal(debt)">Editar</button>
              </div>
           </div>
         </div>

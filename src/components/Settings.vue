@@ -86,7 +86,6 @@
              <option value="yyyy-mm-dd">yyyy-mm-dd</option>
              <option value="mm/dd/yyyy">mm/dd/yyyy</option>
          </select>
-         <div class="text-end text-muted small">_/_/_</div>
       </div>
     </div>
     
